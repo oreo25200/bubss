@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Gift For You ♡</title>
+  <meta name="description" content="A little something made just for you, with love and care." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loading-screen">
+    <div class="loading-content">
+      <div class="loading-hearts">
+        <span>♡</span><span>♡</span><span>♡</span>
+      </div>
+      <p class="loading-text">Preparing something special for you...</p>
+      <div class="loading-bar-wrap"><div class="loading-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ===== OPENING PAGE ===== -->
+  <div id="opening-page" class="page hidden">
+    <!-- Falling petals container -->
+    <div id="petals-container"></div>
+    <!-- Floating hearts container -->
+    <div id="hearts-container"></div>
+    <!-- Stars container -->
+    <div id="stars-container"></div>
+
+    <div class="opening-content">
+      <div class="opening-photo-frame">
+        <img src="assets/foto-utama.jpg" alt="For You" class="opening-photo" onerror="this.src='';this.style.display='none';this.parentElement.classList.add('no-photo')" />
+        <div class="photo-fallback">
+          <span>🌸</span>
+          <p>Your photo here</p>
+        </div>
+        <div class="photo-deco photo-deco-1">🌸</div>
+        <div class="photo-deco photo-deco-2">💫</div>
+        <div class="photo-deco photo-deco-3">🌷</div>
+        <div class="photo-deco photo-deco-4">✨</div>
+      </div>
+
+      <div class="opening-text">
+        <div class="sparkle-text">✨ ✨ ✨</div>
+        <h1 class="opening-title">Hey, Pretty Girl! ♡</h1>
+        <p class="opening-subtitle">Someone made a little something<br/>just for you.</p>
+        <button id="open-btn" class="btn-open">
+          <span>Open Your Little Surprise ♡</span>
+          <div class="btn-sparkle"></div>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <div id="main-content" class="hidden">
+
+    <!-- Persistent floating elements -->
+    <div id="bg-petals"></div>
+    <div id="bg-hearts-float"></div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-logo">♡ For You</div>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#message">Message</a>
+        <a href="#motivation">Motivation</a>
+        <a href="#study">Study</a>
+        <a href="#letter">Letter</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+      <div class="nav-music-mini" id="nav-music-mini">
+        <div class="mini-eq" id="mini-eq">
+          <span></span><span></span><span></span><span></span><span></span>
+        </div>
+        <button id="nav-play-btn" class="nav-play-btn" title="Play/Pause">▶</button>
+      </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-bg-deco"></div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-photo-wrap reveal">
+            <div class="hero-photo-frame">
+              <img src="assets/foto-utama.jpg" alt="Beautiful Girl" class="hero-photo" onerror="this.src='';this.style.display='none';this.parentElement.classList.add('no-photo')" />
+              <div class="hero-photo-fallback">
+                <div class="fallback-icon">🌸</div>
+                <p>Add your photo to<br/>assets/foto-utama.jpg</p>
+              </div>
+            </div>
+            <div class="hero-deco h-deco-1">🌸</div>
+            <div class="hero-deco h-deco-2">💕</div>
+            <div class="hero-deco h-deco-3">🌷</div>
+            <div class="hero-deco h-deco-4">✨</div>
+            <div class="hero-deco h-deco-5">🦋</div>
+          </div>
+
+          <div class="hero-text reveal">
+            <div class="hero-badge">✨ especially for you ✨</div>
+            <h1 class="hero-title">Hello,<br/><span class="gradient-text">Beautiful Girl!</span> 🌷</h1>
+            <p class="hero-desc">Before you start studying, I just want to remind you<br/>how <strong>amazing</strong> you are.</p>
+            <a href="#message" class="btn-primary">
+              Read My Little Message ♡
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MESSAGE SECTION ===== -->
+    <section id="message" class="section message-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">💌 for you</div>
+          <h2 class="section-title">A Little Message From the Heart</h2>
+        </div>
+
+        <div class="message-card reveal">
+          <div class="message-card-deco top-deco">🌸 ♡ 🌸</div>
+          <div class="message-body" id="message-body">
+            <p class="message-greeting">Hei, kamu yang cantik! ♡</p>
+            <div class="message-paragraphs" id="typed-message">
+              <p>Aku tahu mungkin sekarang kamu sedang sibuk mempersiapkan ujian. Banyak materi yang harus dipelajari, banyak hal yang harus dipahami, dan mungkin ada saatnya kamu merasa lelah atau bahkan ingin menyerah.</p>
+              <p>Tapi, aku mau kamu tahu satu hal...</p>
+              <p class="message-highlight">Jangan pernah meremehkan kemampuan dirimu sendiri. Kamu sudah sampai sejauh ini, dan itu adalah sesuatu yang patut kamu banggakan.</p>
+              <p>Belajar memang tidak selalu mudah. Ada kalanya kamu merasa kesulitan memahami sesuatu, tetapi bukan berarti kamu tidak mampu.</p>
+              <p>Pelan-pelan saja, ya. Tidak perlu terburu-buru. Satu halaman, satu materi, dan satu langkah kecil setiap harinya.</p>
+              <p>Jangan lupa istirahat, makan yang cukup, dan tetap jaga kesehatanmu.</p>
+              <p>Aku percaya kamu bisa melewati semuanya.</p>
+              <p class="message-closing">Semangat ujiannya, perempuan cantik. Aku berharap semua usaha dan kerja kerasmu mendapatkan hasil yang terbaik.</p>
+              <p class="message-final"><strong>You can do it. I believe in you! ♡</strong></p>
+            </div>
+          </div>
+          <div class="message-card-deco bot-deco">💕 ✨ 💕</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== MUSIC PLAYER ===== -->
+    <section id="music" class="section music-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">🎵 just for you</div>
+          <h2 class="section-title">A Little Melody For You ♫</h2>
+          <p class="section-subtitle">Hope this song makes your day a little brighter.</p>
+        </div>
+
+        <div class="music-player reveal">
+          <div class="music-player-inner">
+            <div class="music-cover">
+              <div class="music-cover-art">🎵</div>
+              <div class="music-vinyl" id="music-vinyl"></div>
+            </div>
+            <div class="music-info">
+              <h3 class="music-title">A Little Melody For You</h3>
+              <p class="music-artist">With Love ♡</p>
+
+              <!-- Equalizer -->
+              <div class="equalizer" id="equalizer">
+                <span></span><span></span><span></span>
+                <span></span><span></span><span></span>
+                <span></span><span></span>
+              </div>
+
+              <!-- Progress -->
+              <div class="music-progress-wrap">
+                <span class="time-current" id="time-current">0:00</span>
+                <div class="music-progress-bar" id="progress-bar">
+                  <div class="music-progress-fill" id="progress-fill"></div>
+                  <div class="music-progress-thumb" id="progress-thumb"></div>
+                </div>
+                <span class="time-total" id="time-total">0:00</span>
+              </div>
+
+              <!-- Controls -->
+              <div class="music-controls">
+                <button class="btn-music mute-btn" id="mute-btn" title="Mute/Unmute">🔊</button>
+                <button class="btn-music play-pause-btn" id="play-pause-btn" title="Play/Pause">
+                  <span id="play-icon">▶</span>
+                </button>
+                <div class="volume-wrap">
+                  <input type="range" id="volume-slider" class="volume-slider" min="0" max="1" step="0.01" value="0.7" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hidden audio element -->
+        <audio id="audio-player" src="assets/music.mp3" preload="metadata"></audio>
+      </div>
+    </section>
+
+    <!-- ===== DAILY MOTIVATION ===== -->
+    <section id="motivation" class="section motivation-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">💪 you got this</div>
+          <h2 class="section-title">A Little Reminder For You ♡</h2>
+        </div>
+
+        <div class="motivation-card reveal">
+          <div class="motivation-deco-top">✨</div>
+          <div class="motivation-quote" id="motivation-quote">
+            <div class="quote-mark">"</div>
+            <p id="quote-text">Believe in yourself. You've got this!</p>
+            <div class="quote-mark close">"</div>
+          </div>
+          <button class="btn-primary motivation-btn" id="motivation-btn">
+            Give Me Motivation ♡
+          </button>
+          <div class="motivation-deco-bot">🌸 💕 🌸</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STUDY TIMER (POMODORO) ===== -->
+    <section id="study" class="section study-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">📚 let's study!</div>
+          <h2 class="section-title">Study Mode 🌟</h2>
+          <p class="section-subtitle">Little steps lead to big achievements.<br/><em>Focus on your dreams, pretty girl!</em></p>
+        </div>
+
+        <div class="pomodoro-wrap reveal">
+          <div class="pomodoro-card">
+            <div class="pomodoro-mode-label" id="pomodoro-mode-label">Focus Time 🧠</div>
+
+            <div class="pomodoro-circle-wrap">
+              <svg class="pomodoro-svg" viewBox="0 0 200 200">
+                <circle class="circle-bg" cx="100" cy="100" r="88" />
+                <circle class="circle-progress" id="circle-progress" cx="100" cy="100" r="88"
+                  stroke-dasharray="553" stroke-dashoffset="0" />
+              </svg>
+              <div class="pomodoro-time-display">
+                <div class="pomodoro-time" id="pomodoro-time">25:00</div>
+                <div class="pomodoro-label" id="pomodoro-label">minutes</div>
+              </div>
+            </div>
+
+            <div class="pomodoro-controls">
+              <button class="btn-pomo" id="pomo-start">▶ Start</button>
+              <button class="btn-pomo btn-pomo-secondary" id="pomo-pause">⏸ Pause</button>
+              <button class="btn-pomo btn-pomo-secondary" id="pomo-reset">↺ Reset</button>
+            </div>
+
+            <div class="pomodoro-sessions">
+              <span class="session-dot active" id="dot-1"></span>
+              <span class="session-dot" id="dot-2"></span>
+              <span class="session-dot" id="dot-3"></span>
+              <span class="session-dot" id="dot-4"></span>
+            </div>
+
+            <div class="pomodoro-message" id="pomodoro-message">Ready to study? You can do it! ♡</div>
+          </div>
+
+          <!-- Notification overlay -->
+          <div class="pomo-notification hidden" id="pomo-notification">
+            <div class="pomo-notif-inner">
+              <div class="pomo-notif-emoji" id="pomo-notif-emoji">🎉</div>
+              <h3 id="pomo-notif-title">Great job!</h3>
+              <p id="pomo-notif-msg">Time for a little break. You deserve it!</p>
+              <button class="btn-primary" id="pomo-notif-btn">Let's Go! ♡</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SURPRISE LETTER ===== -->
+    <section id="letter" class="section letter-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">💌 open me</div>
+          <h2 class="section-title">There's Something I Want You to Know... 💌</h2>
+        </div>
+
+        <div class="envelope-wrap reveal">
+          <div class="envelope" id="envelope">
+            <div class="envelope-flap" id="envelope-flap"></div>
+            <div class="envelope-body">
+              <div class="envelope-front" id="envelope-front">
+                <div class="envelope-seal">♡</div>
+                <p class="envelope-to">To: You 🌸</p>
+                <p class="envelope-from">From: Someone who cares ♡</p>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn-primary" id="open-letter-btn">Open Your Letter ♡</button>
+
+          <!-- Letter content (hidden initially) -->
+          <div class="letter-content hidden" id="letter-content">
+            <div class="letter-paper">
+              <div class="letter-deco-top">🌸 ♡ 🌸</div>
+              <p class="letter-salutation">Untuk kamu yang selalu berusaha...</p>
+              <div class="letter-body">
+                <p>Kalau suatu saat kamu merasa lelah, ingat bahwa kamu tidak harus selalu kuat setiap waktu.</p>
+                <p>Tidak apa-apa kalau ingin beristirahat. Tidak apa-apa kalau sesekali merasa kesulitan.</p>
+                <p class="letter-highlight">Jangan terlalu keras kepada dirimu sendiri.</p>
+                <p>Aku berharap kamu selalu punya alasan untuk tersenyum, punya semangat untuk terus melangkah, dan mendapatkan banyak hal baik dalam hidupmu.</p>
+                <p>Semoga ujianmu berjalan lancar, semua materi yang kamu pelajari bisa kamu ingat, dan hasilnya sesuai dengan apa yang kamu harapkan.</p>
+                <p class="letter-closing">You deserve happiness, beautiful girl.</p>
+              </div>
+              <p class="letter-hug">Sending you a virtual hug! ♡</p>
+              <div class="letter-deco-bot">💕 ✨ 💕</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== VIRTUAL HUG ===== -->
+    <section id="hug" class="section hug-section">
+      <div class="container">
+        <div class="hug-card reveal">
+          <h2 class="hug-title">Need a Hug? 🤗</h2>
+          <p class="hug-desc">Press the button and I'll send you one right away.</p>
+          <button class="btn-hug" id="hug-btn">Send Me a Hug ♡</button>
+          <div class="hug-message hidden" id="hug-message">
+            <p>Sending you the biggest virtual hug! 🤗💕</p>
+          </div>
+          <div id="hug-hearts-container"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section id="gallery" class="section gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-badge">📷 little moments</div>
+          <h2 class="section-title">Little Moments ✨</h2>
+        </div>
+
+        <div class="gallery-single reveal" id="gallery-grid">
+          <div class="gallery-item gallery-featured">
+            <div class="gallery-img-wrap">
+              <img src="assets/foto-utama.jpg" alt="Little Moment" class="gallery-img" />
+              <div class="gallery-overlay"><span>🌸 You are beautiful 🌸</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FINAL SECTION ===== -->
+    <section id="final" class="section final-section">
+      <div id="final-petals"></div>
+      <div class="container">
+        <div class="final-content reveal">
+          <div class="final-deco">🌸 🌷 🌸</div>
+          <h2 class="final-title">Good Luck on Your Exam,<br/><span class="gradient-text">Pretty Girl!</span> ♡</h2>
+          <div class="final-message">
+            <p>May your hard work turn into beautiful results.</p>
+            <p>Keep smiling, keep believing, and never stop trying.</p>
+            <p class="final-closing">I'm rooting for you! 💕</p>
+          </div>
+          <button class="btn-primary final-hug-btn" id="final-hug-btn">One More Hug Before You Go ♡</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+      <div class="footer-hearts">♡ ♡ ♡</div>
+      <p class="footer-text">Made with a little care, especially for you. ♡</p>
+      <p class="footer-sub">With love &amp; sincerity 🌸</p>
+    </footer>
+
+  </div><!-- end #main-content -->
+
+  <!-- Hug Hearts Overlay (global) -->
+  <div id="hug-overlay" class="hug-overlay hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
